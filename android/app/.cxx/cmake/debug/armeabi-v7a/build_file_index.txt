@@ -1,0 +1,2 @@
+/Users/sorydima/katya/android/olm/CMakeLists.txt
+/Users/sorydima/katya/android/olm/cmake/OlmConfig.cmake.in
